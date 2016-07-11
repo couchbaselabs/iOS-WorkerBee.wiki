@@ -41,3 +41,12 @@ ForestDB
 |Test14_ReduceView       |nd=1000                          |10        |10        |
 |Test15_AllDocsQuery     |dz=1000, nd=1000                 |14        |12        |
 |Test16_CompactDB        |dz=1000, az=100000, na=1, nrev=25|697       |705       |
+
+###Note:
+- dz=doc size
+- nd=number of docs
+- az=attachment size
+- na=number of attachments per doc
+- nrev = number of revisions per doc
+- nr=number of test rounds
+- nu=number of updates
