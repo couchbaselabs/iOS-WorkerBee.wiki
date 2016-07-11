@@ -1,5 +1,3 @@
-## 1.2.1
-
 SQLite
 
 |Test                    |Parameters                       |1.2.1 (ms)|1.3.0 (ms)|
