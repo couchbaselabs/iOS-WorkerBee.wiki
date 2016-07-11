@@ -52,4 +52,4 @@ ForestDB
 - nu=number of updates
 
 ###Note
-- All tests ran on an iPhone 6 device
+- All tests ran on an iPhone 6 device with iOS 9.3.2
