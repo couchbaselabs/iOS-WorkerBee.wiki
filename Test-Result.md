@@ -42,7 +42,7 @@ ForestDB
 |Test15_AllDocsQuery     |dz=1000, nd=1000                 |14        |12        |
 |Test16_CompactDB        |dz=1000, az=100000, na=1, nrev=25|697       |705       |
 
-###Note:
+###Parameters
 - dz=doc size
 - nd=number of docs
 - az=attachment size
@@ -50,3 +50,6 @@ ForestDB
 - nrev = number of revisions per doc
 - nr=number of test rounds
 - nu=number of updates
+
+###Note
+- All tests ran on an iPhone 6 device
