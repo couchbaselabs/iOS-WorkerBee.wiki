@@ -1,4 +1,4 @@
-##CBL-iOS
+#CBL-iOS
 
 SQLite
 
@@ -45,47 +45,47 @@ ForestDB
 ###Note
 - All tests ran on an iPhone 6 device with iOS 9.3.2
 
-## CBL Android
+# CBL Android
 
 |Test                    |Parameters                       |1.2.1 (ms)|1.3.0 (ms)|
 |------------------------|---------------------------------|----------|----------|
-|Test01_CreateDocs       |dz=1000, nd=1000                 |318       |799       |
-|Test02_CreateDocsNoTrans|dz=1000, nd=1000                 |1065      |4739      |
-|Test03_ReadDocs         |dz=1000, nd=1000                 |107       |449       |
-|Test04_CreateAttachments|az=500000, nd=100                |1318      |1122      |
-|Test05_ReadAttachments  |az=500000, nd=100                |336       |507       |
-|Test06_PushReplication  |dz=1000, az=0, nd=1000           |1077      |1421      |
-|Test07_PullReplication  |dz=1000, az=0, nd=1000           |1288      |1206      |
-|Test08_DocRevisions     |dz=100, nu=25                    |23232     |24367     |
-|Test09_LoadDB           |dz=1000, nu=1000, nr=5           |99        |54        |
-|Test10_DeleteDB         |dz=1000, nd=1000                 |59        |10        |
-|Test11_DeleteDocs       |dz=1000, nd=1000                 |8908      |8893      |
-|Test12_IndexView        |nd=1000                          |55        |298       |
-|Test13_QueryView        |nd=1000                          |18        |51        |
-|Test14_ReduceView       |nd=1000                          |12        |31        |
-|Test15_AllDocsQuery     |dz=1000, nd=1000                 |13        |30        |
-|Test16_CompactDB        |dz=1000, az=100000, na=1, nrev=25|6621      |1255      |
+|Test01_CreateDocs       |dz=1000, nd=1000                 |890       |799       |
+|Test02_CreateDocsNoTrans|dz=1000, nd=1000                 |4939      |4739      |
+|Test03_ReadDocs         |dz=1000, nd=1000                 |445       |449       |
+|Test04_CreateAttachments|az=500000, nd=100                |1145      |1122      |
+|Test05_ReadAttachments  |az=500000, nd=100                |514       |507       |
+|Test06_PushReplication  |dz=1000, az=0, nd=1000           |4427      |1421      |
+|Test07_PullReplication  |dz=1000, az=0, nd=1000           |1557      |1206      |
+|Test08_DocRevisions     |dz=100, nu=25                    |17969     |24367     |
+|Test09_LoadDB           |dz=1000, nu=1000, nr=5           |49        |54        |
+|Test10_DeleteDB         |dz=1000, nd=1000                 |5         |10        |
+|Test11_DeleteDocs       |dz=1000, nd=1000                 |7843      |8893      |
+|Test12_IndexView        |nd=1000                          |295       |298       |
+|Test13_QueryView        |nd=1000                          |29        |51        |
+|Test14_ReduceView       |nd=1000                          |49        |31        |
+|Test15_AllDocsQuery     |dz=1000, nd=1000                 |15        |30        |
+|Test16_CompactDB        |dz=1000, az=100000, na=1, nrev=25|3401      |1255      |
 
 ForestDB
 
 |Test                    |Parameters                       |1.2.1 (ms)|1.3.0 (ms)|
 |------------------------|---------------------------------|----------|----------|
-|Test01_CreateDocs       |dz=1000, nd=1000                 |182       |383       |
-|Test02_CreateDocsNoTrans|dz=1000, nd=1000                 |3821      |5500      |
-|Test03_ReadDocs         |dz=1000, nd=1000                 |58        |191       |
-|Test04_CreateAttachments|az=500000, nd=100                |1351      |1050      |
-|Test05_ReadAttachments  |az=500000, nd=100                |228       |434       |
-|Test06_PushReplication  |dz=1000, az=0, nd=1000           |1415      |1241      |
-|Test07_PullReplication  |dz=1000, az=0, nd=1000           |829       |1244      |
-|Test08_DocRevisions     |dz=100, nu=25                    |8554      |11065     |
-|Test09_LoadDB           |dz=1000, nu=1000, nr=5           |89        |193       |
+|Test01_CreateDocs       |dz=1000, nd=1000                 |378       |383       |
+|Test02_CreateDocsNoTrans|dz=1000, nd=1000                 |4910      |5500      |
+|Test03_ReadDocs         |dz=1000, nd=1000                 |208       |191       |
+|Test04_CreateAttachments|az=500000, nd=100                |1093      |1050      |
+|Test05_ReadAttachments  |az=500000, nd=100                |456       |434       |
+|Test06_PushReplication  |dz=1000, az=0, nd=1000           |1281      |1241      |
+|Test07_PullReplication  |dz=1000, az=0, nd=1000           |1718      |1244      |
+|Test08_DocRevisions     |dz=100, nu=25                    |11362     |11065     |
+|Test09_LoadDB           |dz=1000, nu=1000, nr=5           |227       |193       |
 |Test10_DeleteDB         |dz=1000, nd=1000                 |4         |3         |
-|Test11_DeleteDocs       |dz=1000, nd=1000                 |3417      |5050      |
-|Test12_IndexView        |nd=1000                          |74        |198       |
-|Test13_QueryView        |nd=1000                          |13        |33        |
-|Test14_ReduceView       |nd=1000                          |10        |53        |
-|Test15_AllDocsQuery     |dz=1000, nd=1000                 |14        |41        |
-|Test16_CompactDB        |dz=1000, az=100000, na=1, nrev=25|697       |415       |
+|Test11_DeleteDocs       |dz=1000, nd=1000                 |5573      |5050      |
+|Test12_IndexView        |nd=1000                          |239       |198       |
+|Test13_QueryView        |nd=1000                          |35        |33        |
+|Test14_ReduceView       |nd=1000                          |52        |53        |
+|Test15_AllDocsQuery     |dz=1000, nd=1000                 |41        |41        |
+|Test16_CompactDB        |dz=1000, az=100000, na=1, nrev=25|415       |415       |
 
 ###Note
 - All tests ran on an Nexus 6P with Android 6.0.1
