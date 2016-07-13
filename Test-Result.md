@@ -56,12 +56,12 @@ ForestDB
 |Test05_ReadAttachments  |az=500000, nd=100                |514       |507       |
 |Test06_PushReplication  |dz=1000, az=0, nd=1000           |4427      |1421      |
 |Test07_PullReplication  |dz=1000, az=0, nd=1000           |1557      |1206      |
-|Test08_DocRevisions     |dz=100, nu=25                    |17969     |24367     |
+|Test08_DocRevisions     |dz=100, nu=25                    |17969     |16447     |
 |Test09_LoadDB           |dz=1000, nu=1000, nr=5           |49        |54        |
 |Test10_DeleteDB         |dz=1000, nd=1000                 |5         |10        |
-|Test11_DeleteDocs       |dz=1000, nd=1000                 |7843      |8893      |
+|Test11_DeleteDocs       |dz=1000, nd=1000                 |7843      |7588      |
 |Test12_IndexView        |nd=1000                          |295       |298       |
-|Test13_QueryView        |nd=1000                          |29        |51        |
+|Test13_QueryView        |nd=1000                          |29        |32        |
 |Test14_ReduceView       |nd=1000                          |49        |31        |
 |Test15_AllDocsQuery     |dz=1000, nd=1000                 |15        |30        |
 |Test16_CompactDB        |dz=1000, az=100000, na=1, nrev=25|3401      |1255      |
