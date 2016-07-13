@@ -54,9 +54,9 @@ ForestDB
 |Test03_ReadDocs         |dz=1000, nd=1000                 |107       |449       |
 |Test04_CreateAttachments|az=500000, nd=100                |1318      |1122      |
 |Test05_ReadAttachments  |az=500000, nd=100                |336       |507       |
-|Test06_PushReplication  |dz=1000, az=0, nd=1000           |1077      |1121      |
-|Test07_PullReplication  |dz=1000, az=0, nd=1000           |1288      |943       |
-|Test08_DocRevisions     |dz=100, nu=25                    |23232     |22923     |
+|Test06_PushReplication  |dz=1000, az=0, nd=1000           |1077      |1421      |
+|Test07_PullReplication  |dz=1000, az=0, nd=1000           |1288      |1206      |
+|Test08_DocRevisions     |dz=100, nu=25                    |23232     |24367     |
 |Test09_LoadDB           |dz=1000, nu=1000, nr=5           |99        |54        |
 |Test10_DeleteDB         |dz=1000, nd=1000                 |59        |10        |
 |Test11_DeleteDocs       |dz=1000, nd=1000                 |8908      |8893      |
