@@ -91,7 +91,7 @@ ForestDB
 
 ###Note
 - All tests ran on an Nexus 6P with Android 6.0.1
-- Number in () is measured by using Nexus 6 with Android 6.0.1
+- Number in () is measured by using Nexus 6 with Android 6.0.1 CBL Android Build: 1.3.0-43
 
 ###Parameters
 - dz=doc size
