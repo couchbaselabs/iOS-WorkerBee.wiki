@@ -9,8 +9,8 @@ SQLite
 |Test03_ReadDocs         |dz=1000, nd=1000                 |107       |97        |
 |Test04_CreateAttachments|az=500000, nd=100                |1318      |1236      |
 |Test05_ReadAttachments  |az=500000, nd=100                |336       |306       |
-|Test06_PushReplication  |dz=1000, az=0, nd=1000           |1077      |1121      |
-|Test07_PullReplication  |dz=1000, az=0, nd=1000           |1288      |943       |
+|Test06_PushReplication  |dz=1000, az=0, nd=1000           |1077      |880       |
+|Test07_PullReplication  |dz=1000, az=0, nd=1000           |1288      |1214      |
 |Test08_DocRevisions     |dz=100, nu=25                    |23232     |23923     |
 |Test09_LoadDB           |dz=1000, nu=1000, nr=5           |99        |93        |
 |Test10_DeleteDB         |dz=1000, nd=1000                 |59        |45        |
@@ -30,8 +30,8 @@ ForestDB
 |Test03_ReadDocs         |dz=1000, nd=1000                 |58        |50        |
 |Test04_CreateAttachments|az=500000, nd=100                |1351      |1183      |
 |Test05_ReadAttachments  |az=500000, nd=100                |228       |132       |
-|Test06_PushReplication  |dz=1000, az=0, nd=1000           |1415      |1029      |
-|Test07_PullReplication  |dz=1000, az=0, nd=1000           |829       |694       |
+|Test06_PushReplication  |dz=1000, az=0, nd=1000           |1415      |839      |
+|Test07_PullReplication  |dz=1000, az=0, nd=1000           |829       |835       |
 |Test08_DocRevisions     |dz=100, nu=25                    |8554      |8853      |
 |Test09_LoadDB           |dz=1000, nu=1000, nr=5           |89        |92        |
 |Test10_DeleteDB         |dz=1000, nd=1000                 |4         |4         |
