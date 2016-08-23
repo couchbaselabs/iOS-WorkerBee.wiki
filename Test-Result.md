@@ -43,7 +43,7 @@ ForestDB
 |Test16_CompactDB        |dz=1000, az=100000, na=1, nrev=25|697       |748          |751         |
 
 ###Note
-- All tests ran on an iPhone 6 device, iOS 9.3.2 with CBL iOS 1.3.0-56
+- All tests ran on an iPhone 6 device, iOS 9.3.2
 
 # CBL Android
 
