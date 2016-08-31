@@ -1,5 +1,3 @@
-#CBL-iOS
-
 SQLite
 
 |Test                    |Parameters                       |1.2.1 (ms)|1.3.0-56 (ms)|1.3.1-5 (ms)|
