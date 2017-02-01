@@ -42,3 +42,4 @@ ForestDB
 
 ###Note
 - All tests ran on an iPhone 6 device, iOS 9.3.2
+- 1.4-35 Tests ran on an iPhone 6 device, iOS 10.2
