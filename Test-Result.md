@@ -7,8 +7,8 @@ SQLite
 |Test03_ReadDocs         |dz=1000, nd=1000                 |107       |97           |98          |100         |
 |Test04_CreateAttachments|az=500000, nd=100                |1318      |1236         |1280        |1299        |
 |Test05_ReadAttachments  |az=500000, nd=100                |336       |306          |327         |326         |
-|Test06_PushReplication  |dz=1000, az=0, nd=1000           |1077      |880          |835         ||
-|Test07_PullReplication  |dz=1000, az=0, nd=1000           |1288      |1214         |1051        ||
+|Test06_PushReplication  |dz=1000, az=0, nd=1000           |1077      |880          |835         |841         |
+|Test07_PullReplication  |dz=1000, az=0, nd=1000           |1288      |1214         |1051        |893         |
 |Test08_DocRevisions     |dz=100, nu=25                    |23232     |23923        |22576       |1936        |
 |Test09_LoadDB           |dz=1000, nu=1000, nr=5           |99        |93           |95          |92          |
 |Test10_DeleteDB         |dz=1000, nd=1000                 |59        |45           |46          |47          |
@@ -28,8 +28,8 @@ ForestDB
 |Test03_ReadDocs         |dz=1000, nd=1000                 |58        |50           |47          |50          |
 |Test04_CreateAttachments|az=500000, nd=100                |1351      |1183         |1198        |1331        |
 |Test05_ReadAttachments  |az=500000, nd=100                |228       |132          |135         |274         |
-|Test06_PushReplication  |dz=1000, az=0, nd=1000           |1415      |839          |785         ||
-|Test07_PullReplication  |dz=1000, az=0, nd=1000           |829       |835          |707         ||
+|Test06_PushReplication  |dz=1000, az=0, nd=1000           |1415      |839          |785         |909         |
+|Test07_PullReplication  |dz=1000, az=0, nd=1000           |829       |835          |707         |794         |
 |Test08_DocRevisions     |dz=100, nu=25                    |8554      |8853         |8985        |8720        |
 |Test09_LoadDB           |dz=1000, nu=1000, nr=5           |89        |92           |91          |96          |
 |Test10_DeleteDB         |dz=1000, nd=1000                 |4         |4            |4           |3           |
@@ -42,4 +42,4 @@ ForestDB
 
 ###Note
 - All tests ran on an iPhone 6 device, iOS 9.3.2
-- 1.4-35 Tests ran on an iPhone 6 device, iOS 10.2
+- 1.4-35 Tests ran on an iPhone 6 device, iOS 10.2 with SGW 1.4-55
