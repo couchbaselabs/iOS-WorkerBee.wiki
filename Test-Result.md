@@ -7,8 +7,8 @@ SQLite
 |Test03_ReadDocs         |dz=1000, nd=1000                 |107       |97           |98          |100         |102
 |Test04_CreateAttachments|az=500000, nd=100                |1318      |1236         |1280        |1299        |1305
 |Test05_ReadAttachments  |az=500000, nd=100                |336       |306          |327         |326         |131*
-|Test06_PushReplication  |dz=1000, az=0, nd=1000           |1077      |880          |835         |841         |
-|Test07_PullReplication  |dz=1000, az=0, nd=1000           |1288      |1214         |1051        |893         |
+|Test06_PushReplication  |dz=1000, az=0, nd=1000           |1077      |880          |835         |841         |997
+|Test07_PullReplication  |dz=1000, az=0, nd=1000           |1288      |1214         |1051        |893         |842
 |Test08_DocRevisions     |dz=100, nu=25                    |23232     |23923        |22576       |1936        |2208
 |Test09_LoadDB           |dz=1000, nu=1000, nr=5           |99        |93           |95          |92          |188*
 |Test10_DeleteDB         |dz=1000, nd=1000                 |59        |45           |46          |47          |153*
