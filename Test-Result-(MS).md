@@ -40,6 +40,7 @@ ForestDB
 |Test15_AllDocsQuery     |dz=1000, nd=1000                 |14        |14           |14          |15          |13
 |Test16_CompactDB        |dz=1000, az=100000, na=1, nrev=25|697       |748          |751         |788         |601
 
-###Note
+### Note
 - All tests ran on an iPhone 6 device, iOS 9.3.2
 - 1.4-35 Tests ran on an iPhone 6 device, iOS 10.2 with SGW 1.4-55
+- 1.4.1-3 Tests ran on an iPhone 6 device, iOS 10.3.2 with SGW 1.4.1
