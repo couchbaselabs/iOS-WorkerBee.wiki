@@ -17,7 +17,7 @@ SQLite
 |Test13_QueryView        |nd=1000                          |18        |17           |18          |20          |17
 |Test14_ReduceView       |nd=1000                          |12        |11           |12          |11          |11
 |Test15_AllDocsQuery     |dz=1000, nd=1000                 |13        |14           |14          |12          |12
-|Test16_CompactDB        |dz=1000, az=100000, na=1, nrev=25|6621      |1919         |1596        |1525        |5501
+|Test16_CompactDB        |dz=1000, az=100000, na=1, nrev=25|6621      |1919         |1596        |1525        |5501*
 
 ForestDB
 
